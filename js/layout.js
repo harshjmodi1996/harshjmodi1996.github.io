@@ -2,6 +2,7 @@
   var NAV_LINKS = [
     { href: "index.html", label: "Home" },
     { href: "projects.html", label: "Projects" },
+    { href: "portfolio.html", label: "Portfolio" },
     { href: "publications.html", label: "Publications" },
     { href: "cv.html", label: "CV" },
     { href: "contact.html", label: "Contact" }
