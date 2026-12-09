@@ -306,7 +306,7 @@ figcaption strong {
   color: var(--color-accent);
 }
 
-.iteration .stage {
+.stage {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.1em;
