@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-5G68T47Y69"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-5G68T47Y69');
+  </script>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mechanical Design Portfolio | Harsh Modi</title>
+  <meta name="description" content="Mechanical design portfolio of Harsh Modi: a patent-pending drone that folds mid-flight, UAV mechanisms, test rigs, a field-tested wheat harvester, and production DFM work.">
+  <link rel="icon" href="favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/portfolio.css" rel="stylesheet">
+</head>
+<body>
+  <!--
+    PLACEHOLDERS TO FILL BEFORE PUBLISHING
+    Search this file for class="ph" (inline numbers) and class="ph-figure" (images).
+    Each one shows as a yellow dashed box on the page until replaced.
+  -->
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="pf-hero">
+      <div class="container">
+        <span class="eyebrow">Mechanical Design Portfolio</span>
+        <h1>Hardware that changes shape in flight, and the rigs that prove it works</h1>
+        <p class="lead">I design, build and flight-test UAV mechanisms, from concept CAD through prototype iterations to repeatable test results. Six projects below, from a patent-pending folding drone to production parts at Tata Motors.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Contact Me</a>
+          <a class="btn btn-outline" href="images/Resume_Harsh_Modi_Mechanical.pdf" target="_blank" rel="noopener">Resume</a>
+          <a class="btn btn-outline" href="images/Portfolio_Harsh_Modi.pdf" target="_blank" rel="noopener"><i class="fa fa-file-pdf"></i> PDF version</a>
+        </div>
+
+        <div class="pf-stats">
+          <div class="pf-stat"><span class="num">450 &rarr; 150 mm</span><span class="label">Width change mid-flight, from a single joint</span></div>
+          <div class="pf-stat"><span class="num">1 actuator</span><span class="label">Drives the entire fold</span></div>
+          <div class="pf-stat"><span class="num">Patent pending</span><span class="label">US Application No. 19/665,391</span></div>
+          <div class="pf-stat"><span class="num">150+ parts</span><span class="label">Taken through supplier qualification into production</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECT INDEX ============ -->
+    <section class="section section-alt" style="padding-top:56px;padding-bottom:56px;">
+      <div class="container">
+        <div class="pf-index">
+          <a href="#morphocopter">
+            <div class="thumb"><img src="images/portfolio/morpho-hero.jpg" alt="MorphoCopter prototype"></div>
+            <div class="meta"><span class="num-tag">01</span><h3>MorphoCopter</h3><p>Drone that folds mid-flight</p></div>
+          </a>
+          <a href="#vtol">
+            <div class="thumb"><img src="images/portfolio/vtol-cad.jpg" alt="VTOL tilt mechanism CAD"></div>
+            <div class="meta"><span class="num-tag">02</span><h3>VTOL tilt mechanism</h3><p>Hover-to-cruise transition</p></div>
+          </a>
+          <a href="#payload-drop">
+            <div class="thumb"><img src="images/portfolio/drop-cad.jpg" alt="Payload drop mechanism CAD"></div>
+            <div class="meta"><span class="num-tag">03</span><h3>Payload-drop mechanism</h3><p>Rack-and-pinion release</p></div>
+          </a>
+          <a href="#test-rigs">
+            <div class="thumb"><img src="images/portfolio/thrust-stand-cad.jpg" alt="Thrust stand CAD"></div>
+            <div class="meta"><span class="num-tag">04</span><h3>Test rigs</h3><p>Thrust stands and 3-DOF attitude rig</p></div>
+          </a>
+          <a href="#harvester">
+            <div class="thumb"><img src="images/portfolio/harvester-pedal-cad.jpg" alt="Wheat harvester CAD"></div>
+            <div class="meta"><span class="num-tag">05</span><h3>Wheat harvester</h3><p>Mechanisms, CNC, field trials</p></div>
+          </a>
+          <a href="#dfm">
+            <div class="thumb text-only">150+ parts</div>
+            <div class="meta"><span class="num-tag">06</span><h3>Production DFM</h3><p>Tata Motors supplier quality</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 01 MORPHOCOPTER ============ -->
+    <section class="case" id="morphocopter">
+      <div class="container">
+        <div class="case-head">
+          <div>
+            <span class="case-num">01 &middot; PhD research</span>
+            <h2>MorphoCopter: a quadrotor that folds into a bicopter mid-flight</h2>
+            <p class="tagline">A single servo-driven joint narrows the drone from 450 mm to 150 mm so it can fly through gaps narrower than its own width, while staying fully controllable at every fold angle.</p>
+          </div>
+        </div>
+
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Lead designer, concept to flight</dd></div>
+          <div><dt>Timeline</dt><dd>Aug 2022 &ndash; present</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, carbon fiber, 3D printing, laser cutting, Vicon</dd></div>
+          <div><dt>Result</dt><dd>Patent pending &middot; IEEE/ASME T-Mech 2025</dd></div>
+        </dl>
+
+        <div class="fig-row wide-left">
+          <figure>
+            <div class="frame"><img src="images/portfolio/morpho-fold-sequence.jpg" alt="Top views of the MorphoCopter at 90, 75, 45 and 0 degree fold angles with measured widths"></div>
+            <figcaption><strong>Continuous fold.</strong> Measured widths of 447, 402.5, 305 and 138 mm at fold angles of 90&deg;, 75&deg;, 45&deg; and 0&deg;. Any angle in between is usable in flight.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img src="images/portfolio/morpho-hero.jpg" alt="MorphoCopter hardware prototype"></div>
+            <figcaption><strong>Flight prototype.</strong> Carbon-fiber and 3D-printed structure, built and assembled in the lab.</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-cols">
+          <div>
+            <h3>Problem &amp; constraints</h3>
+            <p>Drones are large relative to their payloads and cannot enter narrow openings. Earlier morphing designs use many actuated joints, shrink too little, lose control when folded, or need aggressive maneuvers to pass a gap.</p>
+            <ul>
+              <li>Hold structural integrity under flight loads at every fold angle</li>
+              <li>Add as little mass and complexity as possible</li>
+              <li>Transform repeatably in flight without hurting reliability</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Design decisions &amp; tradeoffs</h3>
+            <p>I explored several concepts before choosing a <strong>single-actuator fold</strong>. One joint means fewer failure points, less mass and simpler assembly than multi-joint designs.</p>
+            <ul>
+              <li>Joint geometry and load paths through the whole fold</li>
+              <li>Full control authority in the narrowest configuration</li>
+              <li>Stiffness versus weight in the structural members</li>
+              <li>Actuator sized for worst-case aerodynamic and inertial loads</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="fig-row three">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-cad-1.jpg" alt="MorphoCopter CAD, unfolded quadrotor"></div>
+            <figcaption>CAD: unfolded quadrotor configuration.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-cad-2.jpg" alt="MorphoCopter CAD, partially folded"></div>
+            <figcaption>CAD: partially folded.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-cad-3.jpg" alt="MorphoCopter CAD, folded bicopter"></div>
+            <figcaption>CAD: fully folded bicopter.</figcaption>
+          </figure>
+        </div>
+
+        <h3>Failure &amp; iteration: redesigning the load-bearing joint</h3>
+        <div class="case-body">
+          <p>The first prototype's joint was too compliant and vibrated under load. I redesigned the load-bearing joint and added a <strong>four-bar linkage</strong> between the servo and the arms. The linkage physically limits rotation to the safe range and increases mechanical advantage, so the same servo holds the arms more stiffly. Joint play dropped from <span class="ph">[___]</span> to <span class="ph">[___]</span>.</p>
+        </div>
+
+        <div class="iteration">
+          <figure class="ph-figure">
+            <div class="frame"><i class="fa fa-image"></i>Add: v1 joint (CAD or photo)<br><small>show where the compliance came from</small></div>
+            <figcaption><span class="stage">v1</span><br>Direct servo-to-arm joint: compliant, vibrated under load.</figcaption>
+          </figure>
+          <span class="arrow"><i class="fa fa-arrow-right"></i></span>
+          <figure class="ph-figure">
+            <div class="frame"><i class="fa fa-image"></i>Add: v2 joint with four-bar linkage<br><small>close-up or section view</small></div>
+            <figcaption><span class="stage">v2</span><br>Redesigned joint with four-bar linkage: rotation limited, higher leverage.</figcaption>
+          </figure>
+        </div>
+
+        <div class="fig-row two">
+          <figure class="ph-figure">
+            <div class="frame"><i class="fa fa-pen-ruler"></i>Add: dimensioned drawing of the joint (or one machined/printed part)</div>
+            <figcaption>Part drawing with key dimensions and tolerances.</figcaption>
+          </figure>
+          <div>
+            <h3 style="margin-top:0;">Key specifications</h3>
+            <table class="spec">
+              <tr><th>Configuration</th><td>6+1 DOF quad&ndash;bi copter</td></tr>
+              <tr><th>Width, unfolded &rarr; folded</th><td>447 mm &rarr; 138 mm (measured)</td></tr>
+              <tr><th>Fold actuation</th><td>1 servo + four-bar linkage <span class="ph">[servo model, ___ kg&middot;cm]</span></td></tr>
+              <tr><th>Structure</th><td>Carbon fiber and 3D printing <span class="ph">[which parts, print material]</span></td></tr>
+              <tr><th>All-up mass</th><td><span class="ph">[___ g]</span></td></tr>
+              <tr><th>Prototype iterations</th><td>2</td></tr>
+              <tr><th>Transformation cycles tested</th><td><span class="ph">[___]</span></td></tr>
+            </table>
+          </div>
+        </div>
+
+        <h3>Testing &amp; validation</h3>
+        <div class="case-body">
+          <p>Before risking flight, I characterized propulsion on a custom thrust fixture (project 04) and ran repeated ground transformation tests for repeatability. In a Vicon motion-capture lab, I then swept gap widths from 500 mm down to 175 mm, with 5 trials at each width, to map where the vehicle passes and where it fails. The airframe has also survived several crashes while testing new trajectories.</p>
+        </div>
+
+        <div class="fig-row two">
+          <figure>
+            <div class="frame"><img src="images/portfolio/morpho-gap-330mm.jpg" alt="MorphoCopter at three fold angles in front of a 330 mm gap"></div>
+            <figcaption><strong>330 mm gap.</strong> Unfolded (447 mm) the drone cannot pass; folded to 138 mm it clears easily.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img src="images/portfolio/morpho-gap-flight.jpg" alt="Composite of the MorphoCopter folding to fly through a narrow window"></div>
+            <figcaption><strong>Flight through a narrow window.</strong> The drone folds on approach, passes, and unfolds on the far side.</figcaption>
+          </figure>
+        </div>
+
+        <div class="fig-row two">
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/-Cgr8RbE3Ko?si=6ZO6lvTGLkS9mItW" title="MorphoCopter flight experiments" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div>
+            <div class="outcomes" style="grid-template-columns:1fr;margin-top:0;">
+              <div class="outcome"><strong>Patent pending</strong><span>&ldquo;Transformable Drones,&rdquo; US Application No. 19/665,391</span></div>
+              <div class="outcome"><strong>IEEE/ASME T-Mech 2025</strong><span>MorphoCopter: Design, Modeling, and Control of a New Transformable Quad&ndash;Bi Copter</span></div>
+              <div class="outcome"><strong>IEEE RA-L 2026</strong><span>Autonomous trajectory and fold planning through ultra-narrow passages</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 02 VTOL ============ -->
+    <section class="case" id="vtol">
+      <div class="container">
+        <div class="case-head">
+          <div>
+            <span class="case-num">02 &middot; Internship, NTU Singapore</span>
+            <h2>VTOL tilt mechanism for hover-to-cruise transition</h2>
+            <p class="tagline">A compact servo-actuated 3-DOF mechanism that tilts the rotors of a fixed-wing VTOL UAV between hover and forward flight.</p>
+          </div>
+        </div>
+
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Mechanism designer</dd></div>
+          <div><dt>Timeline</dt><dd>May &ndash; Jul 2017</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, ANSYS, 3D printing, Pixhawk</dd></div>
+          <div><dt>Result</dt><dd>Bench-validated mechanism</dd></div>
+        </dl>
+
+        <div class="fig-row three">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/vtol-cad.jpg" alt="CAD of the VTOL tilt mechanism"></div>
+            <figcaption><strong>CAD.</strong> Thrust and rotation axes placed to coincide, keeping the mechanism compact.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/vtol-hardware.jpg" alt="Assembled VTOL bicopter test frame"></div>
+            <figcaption><strong>Assembled test frame</strong> with Pixhawk, ESCs and BLDC motors.</figcaption>
+          </figure>
+          <figure class="fixed ph-figure">
+            <div class="frame"><i class="fa fa-chart-area"></i>Add: ANSYS stress or deformation plot</div>
+            <figcaption>FEA under the worst-case flight load.</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-cols">
+          <div>
+            <h3>Design &amp; analysis</h3>
+            <ul>
+              <li>Developed several mechanism concepts and compared them on stiffness, weight and simplicity</li>
+              <li>Evaluated hover and forward-flight load cases</li>
+              <li>Sized members through ANSYS stress and deformation analysis over several iterations, reaching a safety factor of <span class="ph">[___]</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Build &amp; test</h3>
+            <ul>
+              <li>3D-printed the final mechanism and assembled it with off-the-shelf UAV components</li>
+              <li>Ground and bench tests confirmed smooth transition and roll, pitch and yaw control authority</li>
+              <li>Confirmed structural integrity under expected loads</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03 PAYLOAD DROP ============ -->
+    <section class="case" id="payload-drop">
+      <div class="container">
+        <div class="case-head">
+          <div>
+            <span class="case-num">03 &middot; Internship, NTU Singapore</span>
+            <h2>Servo-actuated payload-drop mechanism</h2>
+            <p class="tagline">A lightweight rack-and-pinion release that bolts onto an existing UAV with no structural changes.</p>
+          </div>
+        </div>
+
+        <div class="fig-row two">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/drop-cad.jpg" alt="CAD of the rack-and-pinion payload drop mechanism"></div>
+            <figcaption><strong>CAD.</strong> The servo's pinion drives a rack that retracts to release the payload.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/drop-hardware.jpg" alt="3D-printed rack and pinion hardware"></div>
+            <figcaption><strong>3D-printed prototype</strong> used in flight experiments.</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-cols">
+          <div>
+            <h3>Why rack-and-pinion</h3>
+            <p>I chose a rack-and-pinion over linkage designs for predictable linear motion, simple integration and a minimal part count. I sized the gear for the servo's torque limit and packaged it within the existing frame.</p>
+          </div>
+          <div>
+            <h3>Validation</h3>
+            <ul>
+              <li>Released reliably on command in bench tests</li>
+              <li>No accidental release under vibration and handling</li>
+              <li>Deployed to support flight experiments in the lab</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 TEST RIGS ============ -->
+    <section class="case" id="test-rigs">
+      <div class="container">
+        <div class="case-head">
+          <div>
+            <span class="case-num">04 &middot; Master's &amp; PhD research</span>
+            <h2>Test rigs: thrust stands and a 3-DOF attitude rig</h2>
+            <p class="tagline">Fixtures I designed so propulsion choices and controller tuning rest on measurements, not guesswork, and so tests can happen without risking a flight vehicle.</p>
+          </div>
+        </div>
+
+        <h3>Motor&ndash;propeller thrust stands</h3>
+        <div class="fig-row three">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/thrust-stand-cad.jpg" alt="CAD of the lever-arm thrust stand"></div>
+            <figcaption><strong>CAD (IIT Bombay).</strong> Rigid frame for repeatable thrust measurement.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/thrust-stand-photo.jpg" alt="Thrust stand hardware with scale"></div>
+            <figcaption><strong>Built stand</strong> with scale readout: thrust measured against PWM input.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/thrust-fixture-tamu.jpg" alt="Thrust fixture with actual drone arm at Texas A&amp;M"></div>
+            <figcaption><strong>MorphoCopter fixture (Texas A&amp;M).</strong> Mounts the real drone arm on a hinge, away from ground effect, with quick motor swaps.</figcaption>
+          </figure>
+        </div>
+        <div class="fig-row two">
+          <div class="case-body">
+            <p>The stands measured static thrust, current, voltage, motor temperature and efficiency across operating points. Results from <span class="ph">[___]</span> motor&ndash;propeller combinations set the propulsion choice for the flight vehicles.</p>
+          </div>
+          <figure class="ph-figure">
+            <div class="frame"><i class="fa fa-chart-line"></i>Add: thrust vs. PWM (or g/W efficiency) plot</div>
+            <figcaption>Measured thrust curves for the tested combinations.</figcaption>
+          </figure>
+        </div>
+
+        <h3>3-DOF attitude test rig</h3>
+        <div class="fig-row wide-left">
+          <figure>
+            <div class="frame"><img src="images/portfolio/attitude-rig-cad.jpg" alt="CAD of the 3-DOF attitude rig"></div>
+            <figcaption><strong>CAD.</strong> A gimbal gives the quadrotor free roll, pitch and yaw around its center of mass.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame"><img src="images/portfolio/attitude-rig-photo.jpg" alt="Built attitude rig with encoders"></div>
+            <figcaption><strong>Laser-cut build</strong> with rotary encoders as ground truth.</figcaption>
+          </figure>
+        </div>
+        <div class="case-body">
+          <p>The rig let me tune attitude controllers and validate attitude estimation safely, without flying. Encoders on each axis provided ground truth.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 HARVESTER ============ -->
+    <section class="case" id="harvester">
+      <div class="container">
+        <div class="case-head">
+          <div>
+            <span class="case-num">05 &middot; Undergraduate, IIT Gandhinagar</span>
+            <h2>Low-cost wheat harvester for small farms</h2>
+            <p class="tagline">Two generations of a harvester for small farms in India, designed, built and tested in a real wheat field. Published in Springer <em>Lecture Notes in Mechanical Engineering</em>.</p>
+          </div>
+        </div>
+
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Designer and builder</dd></div>
+          <div><dt>Timeline</dt><dd>Jan &ndash; Apr 2018</dd></div>
+          <div><dt>Tools</dt><dd>SolidWorks, CNC machining, fabrication</dd></div>
+          <div><dt>Result</dt><dd><a href="https://doi.org/10.1007/978-981-15-4477-4_32" target="_blank" rel="noopener">Springer LNME 2021</a></dd></div>
+        </dl>
+
+        <div class="fig-row two">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/harvester-pedal-cad.jpg" alt="CAD of the pedal-powered harvester"></div>
+            <figcaption><strong>Gen 1, pedal-powered (CAD).</strong> A Geneva wheel and quick-return mechanism drive a scythe-type blade.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/harvester-pedal-photo.jpg" alt="Built pedal-powered harvester and mechanism close-ups"></div>
+            <figcaption><strong>Gen 1 build.</strong> Several parts CNC-machined.</figcaption>
+          </figure>
+        </div>
+
+        <div class="case-body">
+          <p><strong>What failed:</strong> field trials showed that pedal power could not cut wheat reliably. <strong>Gen 2</strong> replaced the pedal drive and scythe with a DC-motor-driven chainsaw cutter and a comb-shaped sheet-metal guide on a push cart.</p>
+        </div>
+
+        <div class="fig-row two">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/harvester-dc-cad.jpg" alt="CAD of the DC motor harvester"></div>
+            <figcaption><strong>Gen 2, DC motor (CAD).</strong> Chainsaw cutter with a sheet-metal comb.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/harvester-dc-field.jpg" alt="DC motor harvester being tested in a wheat field"></div>
+            <figcaption><strong>Field test</strong> in a wheat farm.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 DFM ============ -->
+    <section class="case" id="dfm">
+      <div class="container">
+        <div class="case-head">
+          <div>
+            <span class="case-num">06 &middot; Industry, Tata Motors</span>
+            <h2>Production DFM and supplier quality</h2>
+            <p class="tagline">Two years taking commercial-vehicle parts from supplier tooling to validated mass production for India's BS VI emissions rollout.</p>
+          </div>
+        </div>
+
+        <dl class="case-meta">
+          <div><dt>Role</dt><dd>Senior Manager, Advance Quality &ndash; Purchase &amp; Supplier Quality</dd></div>
+          <div><dt>Timeline</dt><dd>Aug 2018 &ndash; Aug 2020</dd></div>
+          <div><dt>Parts</dt><dd>Sheet-metal brackets, engine mounts and more</dd></div>
+          <div><dt>Methods</dt><dd>DFM reviews, PPAP, on-site supplier audits</dd></div>
+        </dl>
+
+        <div class="outcomes">
+          <div class="outcome"><strong>150+ parts</strong><span>Qualified and validated with tier-1 suppliers through to production</span></div>
+          <div class="outcome"><strong>~50 designs improved</strong><span>Through DFM feedback to the design team</span></div>
+          <div class="outcome"><strong>Root-cause fixes</strong><span>Diagnosed failure modes and manufacturing defects with suppliers</span></div>
+        </div>
+
+        <div class="case-body" style="margin-top:28px;">
+          <h3>Example DFM change</h3>
+          <p><span class="ph">[Part]</span>: changed <span class="ph">[original design feature]</span> to <span class="ph">[new feature]</span> so the supplier could <span class="ph">[e.g., form it in one operation]</span>, cutting <span class="ph">[cost / lead time / scrap]</span> by <span class="ph">[___%]</span>.</p>
+          <p style="font-size:0.88rem;">Drawings and photos of these parts are proprietary to Tata Motors and are not shown.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="pf-cta">
+      <div class="container">
+        <h2>Want to see more?</h2>
+        <p>Happy to walk through CAD files, test data and design decisions in more detail.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Get in touch</a>
+          <a class="btn btn-outline" href="images/Resume_Harsh_Modi_Mechanical.pdf" target="_blank" rel="noopener">Resume</a>
+          <a class="btn btn-outline" href="publications.html">Publications</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Enlarged image"><img src="" alt=""></div>
+
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    (function () {
+      var box = document.getElementById("lightbox");
+      var big = box.querySelector("img");
+      document.querySelectorAll("figure img").forEach(function (img) {
+        img.addEventListener("click", function () {
+          big.src = img.src;
+          big.alt = img.alt;
+          box.classList.add("open");
+        });
+      });
+      function close() { box.classList.remove("open"); big.src = ""; }
+      box.addEventListener("click", close);
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+    })();
+  </script>
+</body>
+</html>
