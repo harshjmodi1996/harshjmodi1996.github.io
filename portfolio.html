@@ -107,7 +107,7 @@
           </figure>
           <figure>
             <div class="frame"><img src="images/portfolio/morpho-hero.jpg" alt="MorphoCopter hardware prototype"></div>
-            <figcaption><strong>Flight prototype.</strong> Carbon-fiber and 3D-printed structure, built and assembled in the lab.</figcaption>
+            <figcaption><strong>Flight prototype.</strong> Carbon-fiber frame with 3D-printed bushings and tilted motor holders, built and assembled in the lab.</figcaption>
           </figure>
         </div>
 
@@ -148,38 +148,53 @@
           </figure>
         </div>
 
-        <h3>Failure &amp; iteration: redesigning the load-bearing joint</h3>
+        <h3>Failure &amp; iteration: three generations of the fold joint</h3>
         <div class="case-body">
-          <p>The first prototype's joint was too compliant and vibrated under load. I redesigned the load-bearing joint and added a <strong>four-bar linkage</strong> between the servo and the arms. The linkage physically limits rotation to the safe range and increases mechanical advantage, so the same servo holds the arms more stiffly. Joint play dropped from <span class="ph">[___]</span> to <span class="ph">[___]</span>.</p>
+          <p>The fold joint went through three generations. The concept and v2 both put the servo directly under the pivot, driving the arms straight off its output. In v2 that joint was too compliant and vibrated under load. For v3 I separated carrying load from controlling the fold. A long stainless-steel M12 pivot shaft, clamped between two carbon-fiber plates, now carries all the structural load. The servo moves off the pivot axis and only sets the fold angle, through a <strong>four-bar linkage</strong> that also limits rotation to the safe range and adds mechanical advantage. With the servo removed, the pivot is still structurally sound; it simply rotates freely.</p>
         </div>
 
-        <div class="iteration">
-          <figure class="ph-figure">
-            <div class="frame"><i class="fa fa-image"></i>Add: v1 joint (CAD or photo)<br><small>show where the compliance came from</small></div>
-            <figcaption><span class="stage">v1</span><br>Direct servo-to-arm joint: compliant, vibrated under load.</figcaption>
+        <div class="fig-row three">
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-concept-joint.jpg" alt="Concept fold joint with the servo directly under the pivot bolt"></div>
+            <figcaption><span class="stage">Concept</span><br>Servo sits directly under the pivot bolt and drives the arm straight off its output.</figcaption>
           </figure>
-          <span class="arrow"><i class="fa fa-arrow-right"></i></span>
-          <figure class="ph-figure">
-            <div class="frame"><i class="fa fa-image"></i>Add: v2 joint with four-bar linkage<br><small>close-up or section view</small></div>
-            <figcaption><span class="stage">v2</span><br>Redesigned joint with four-bar linkage: rotation limited, higher leverage.</figcaption>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-v2-joint.jpg" alt="v2 fold joint with direct-drive servo"></div>
+            <figcaption><span class="stage">v2</span><br>Direct-drive joint built into the flight frame. Too compliant; vibrated under load.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-v3-joint.jpg" alt="v3 fold joint with pivot shaft between plates and four-bar linkage"></div>
+            <figcaption><span class="stage">v3</span><br>Stainless M12 pivot shaft between carbon-fiber plates carries the load; the offset servo only sets the angle, through a four-bar linkage.</figcaption>
           </figure>
         </div>
 
         <div class="fig-row two">
-          <figure class="ph-figure">
-            <div class="frame"><i class="fa fa-pen-ruler"></i>Add: dimensioned drawing of the joint (or one machined/printed part)</div>
-            <figcaption>Part drawing with key dimensions and tolerances.</figcaption>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-concept-full.jpg" alt="Concept MorphoCopter CAD"></div>
+            <figcaption><strong>Concept layout.</strong> The upper arm pair rotates as one beam about the central pivot.</figcaption>
+          </figure>
+          <figure class="fixed">
+            <div class="frame"><img src="images/portfolio/morpho-v2-full.jpg" alt="v2 MorphoCopter CAD"></div>
+            <figcaption><strong>v2 airframe.</strong> Tube arms with clamped motor mounts and a skid landing gear.</figcaption>
+          </figure>
+        </div>
+
+        <div class="fig-row wide-left">
+          <figure>
+            <div class="frame"><img src="images/portfolio/morpho-fourbar-45deg.jpg" alt="Close-up of the v3 four-bar linkage at a 45 degree fold"></div>
+            <figcaption><strong>v3 four-bar linkage at a 45&deg; fold.</strong> The servo horn drives the arm plate through the coupler link. The light-green parts are 3D-printed bushings. Detailed dimensions are withheld while the patent is pending.</figcaption>
           </figure>
           <div>
             <h3 style="margin-top:0;">Key specifications</h3>
             <table class="spec">
               <tr><th>Configuration</th><td>6+1 DOF quad&ndash;bi copter</td></tr>
               <tr><th>Width, unfolded &rarr; folded</th><td>447 mm &rarr; 138 mm (measured)</td></tr>
-              <tr><th>Fold actuation</th><td>1 servo + four-bar linkage <span class="ph">[servo model, ___ kg&middot;cm]</span></td></tr>
-              <tr><th>Structure</th><td>Carbon fiber and 3D printing <span class="ph">[which parts, print material]</span></td></tr>
-              <tr><th>All-up mass</th><td><span class="ph">[___ g]</span></td></tr>
-              <tr><th>Prototype iterations</th><td>2</td></tr>
-              <tr><th>Transformation cycles tested</th><td><span class="ph">[___]</span></td></tr>
+              <tr><th>Fold actuation</th><td>1 servo + four-bar linkage</td></tr>
+              <tr><th>Structure</th><td>Carbon-fiber plates and tubes, M3/M4 bolted joints</td></tr>
+              <tr><th>Pivot</th><td>Stainless-steel M12 shaft, 3D-printed bushings</td></tr>
+              <tr><th>Load path</th><td>Pivot carries the load; servo only sets the fold angle</td></tr>
+              <tr><th>Propulsion</th><td>EMax 2213 935 kV motors, BLHeli ESCs</td></tr>
+              <tr><th>Design generations</th><td>Concept, v2, v3</td></tr>
             </table>
           </div>
         </div>
@@ -233,7 +248,7 @@
           <div><dt>Result</dt><dd>Bench-validated mechanism</dd></div>
         </dl>
 
-        <div class="fig-row three">
+        <div class="fig-row two">
           <figure class="fixed">
             <div class="frame"><img src="images/portfolio/vtol-cad.jpg" alt="CAD of the VTOL tilt mechanism"></div>
             <figcaption><strong>CAD.</strong> Thrust and rotation axes placed to coincide, keeping the mechanism compact.</figcaption>
@@ -241,10 +256,6 @@
           <figure class="fixed">
             <div class="frame"><img src="images/portfolio/vtol-hardware.jpg" alt="Assembled VTOL bicopter test frame"></div>
             <figcaption><strong>Assembled test frame</strong> with Pixhawk, ESCs and BLDC motors.</figcaption>
-          </figure>
-          <figure class="fixed ph-figure">
-            <div class="frame"><i class="fa fa-chart-area"></i>Add: ANSYS stress or deformation plot</div>
-            <figcaption>FEA under the worst-case flight load.</figcaption>
           </figure>
         </div>
 
@@ -254,7 +265,7 @@
             <ul>
               <li>Developed several mechanism concepts and compared them on stiffness, weight and simplicity</li>
               <li>Evaluated hover and forward-flight load cases</li>
-              <li>Sized members through ANSYS stress and deformation analysis over several iterations, reaching a safety factor of <span class="ph">[___]</span></li>
+              <li>Sized members through ANSYS stress and deformation analysis over several iterations</li>
             </ul>
           </div>
           <div>
@@ -336,11 +347,12 @@
         </div>
         <div class="fig-row two">
           <div class="case-body">
-            <p>The stands measured static thrust, current, voltage, motor temperature and efficiency across operating points. Results from <span class="ph">[___]</span> motor&ndash;propeller combinations set the propulsion choice for the flight vehicles.</p>
+            <p>The stands measured static thrust, current, voltage, motor temperature and efficiency across operating points, and the results set the propulsion choice for the flight vehicles.</p>
+            <p>For the selected EMax 2213 935 kV motors, thrust was nearly linear in the normalized command (R&sup2; = 0.996), reaching about 26 N across four motors at 70% command. That linear map let the flight controller convert desired thrust directly into motor commands.</p>
           </div>
-          <figure class="ph-figure">
-            <div class="frame"><i class="fa fa-chart-line"></i>Add: thrust vs. PWM (or g/W efficiency) plot</div>
-            <figcaption>Measured thrust curves for the tested combinations.</figcaption>
+          <figure>
+            <div class="frame"><img src="images/portfolio/thrust-curve.jpg" alt="Thrust of four EMax 2213 motors versus normalized command, with linear fit"></div>
+            <figcaption><strong>Measured thrust, four motors.</strong> Linear fit: thrust = 40.4 &times; command &minus; 2.68 N.</figcaption>
           </figure>
         </div>
 
